@@ -53,7 +53,7 @@ BookingSchema.pre('save', async function () {
                 throw error;
             }
 
-            throw new Error('Invalid event ID format or database error');
+            throw new Error('Invalid events ID format or database error');
         }
     }
 });
